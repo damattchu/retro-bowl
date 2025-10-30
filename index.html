@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Retro Ball</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="menu">
+    <h1>🏈 RETRO BALL 🏈</h1>
+    <button id="playBtn">Play Game</button>
+    <button id="teamBtn">Team Management</button>
+    <button id="seasonBtn">Season Stats</button>
+  </div>
+
+  <canvas id="gameCanvas" width="800" height="450"></canvas>
+
+  <div id="teamMenu" class="hidden">
+    <h2>Team Management</h2>
+    <p>Upgrade players to improve performance!</p>
+    <button id="upgradeSpeed">Upgrade Speed</button>
+    <button id="upgradeThrow">Upgrade Throw</button>
+    <button id="backToMenu1">Back</button>
+  </div>
+
+  <div id="seasonMenu" class="hidden">
+    <h2>Season Stats</h2>
+    <p id="seasonStats"></p>
+    <button id="backToMenu2">Back</button>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
